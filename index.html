@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdullahi's Corporation - Customer Support</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <div class="container">
+        <div class="info-panel">
+            <div class="logo">
+                <i class="fas fa-shopping-bag"></i>
+                Abdullahi's Corporation
+            </div>
+            <h1>Customer Support</h1>
+            <p>Welcome to our 24/7 customer service chatbot. I'm here to help you with any questions about orders, products, shipping, returns, and more.</p>
+            
+            <div class="features">
+                <div class="feature">
+                    <i class="fas fa-shipping-fast"></i>
+                    <div>Track orders & shipping status</div>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-undo-alt"></i>
+                    <div>Return & exchange assistance</div>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-gift"></i>
+                    <div>Product recommendations</div>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-question-circle"></i>
+                    <div>FAQ & troubleshooting</div>
+                </div>
+            </div>
+            
+            <p style="margin-top: 30px;">Our business hours: Monday to Saturday, 9AM to 8PM</p>
+            <p>Email: support@abdullahicorp.com</p>
+            <p>Phone: +1 (800) 123-4567</p>
+        </div>
+        
+        <div class="chat-container">
+            <div class="chat-header">
+                <i class="fas fa-robot"></i>
+                Customer Support Assistant
+            </div>
+            
+            <div class="chat-messages" id="chatMessages">
+                <div class="message bot-message">
+                    Hello! 👋 I'm Aisha, your virtual assistant from Abdullahi's Corporation. How can I help you today?
+                </div>
+                <div class="message bot-message">
+                    Here are some things I can assist with:
+                    <ul style="margin-top: 10px; margin-left: 20px;">
+                        <li>Order status and tracking</li>
+                        <li>Product information</li>
+                        <li>Returns and exchanges</li>
+                        <li>Payment methods</li>
+                        <li>Store locations</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="typing-indicator" id="typingIndicator">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            
+            <div class="quick-reply" id="quickReplies">
+                <div class="quick-option" onclick="sendMessage(this.textContent)">Order status</div>
+                <div class="quick-option" onclick="sendMessage(this.textContent)">Return policy</div>
+                <div class="quick-option" onclick="sendMessage(this.textContent)">Payment methods</div>
+                <div class="quick-option" onclick="sendMessage(this.textContent)">Store locations</div>
+            </div>
+            
+            <div class="chat-input">
+                <input type="text" id="userInput" placeholder="Type your message here..." onkeypress="handleKeyPress(event)">
+                <button onclick="sendUserMessage()">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+<script src="main.js"></script>
+
+</html>
